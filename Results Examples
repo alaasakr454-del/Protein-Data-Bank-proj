@@ -1,0 +1,127 @@
+===== Option 1: all amino acids (input: 2XHE 1A8O 2BEG 7DDO; 2BEG and 7DDO rejected) =====
+1.ALL
+2.Per category
+3.Within category
+4.Specific AA
+Please choose a number: L   79    9.272300469483568
+V   69    8.098591549295776
+E   67    7.863849765258216
+S   65    7.629107981220658
+R   62    7.276995305164319
+A   60    7.042253521126761
+D   56    6.572769953051644
+K   50    5.868544600938967
+Q   47    5.516431924882629
+I   44    5.164319248826291
+T   43    5.046948356807512
+G   37    4.342723004694836
+N   36    4.225352112676056
+P   28    3.286384976525822
+Y   26    3.051643192488263
+M   25    2.9342723004694835
+F   25    2.9342723004694835
+H   19    2.2300469483568075
+C   10    1.1737089201877933
+W   4    0.4694835680751174
+The minimum distance is : 22.76856242717137
+The maximum distance is : 42.56873551093573
+The median distance is : 32.66864896905355
+The mean distance is : 32.66864896905355
+The standard deviation of distance is : 9.90008654188218
+
+===== Option 2: per category (input: 2XHE 1A8O) =====
+1.ALL
+2.Per category
+3.Within category
+4.Specific AA
+Please choose a number: Category    Frequency   Percentage
+NonPolar     371       43.544600938967136
+Polar        227       26.643192488262912
+Positive     131       15.375586854460094
+Negative     123       14.43661971830986
+The minimum distance is : 22.76856242717137
+The maximum distance is : 42.56873551093573
+The median distance is : 32.66864896905355
+The mean distance is : 32.66864896905355
+The standard deviation of distance is : 9.90008654188218
+
+===== Option 3: Polar AA (input: 2XHE 1A8O) =====
+1.ALL
+2.Per category
+3.Within category
+4.Specific AA
+Please choose a number: Please choose one of the following categories: Polar AA, NonPolar AA, Positive AA, Negative AA: Category   Frequency   Percentage
+S           65           28.634361233480178
+Q           47           20.704845814977972
+T           43           18.94273127753304
+N           36           15.859030837004406
+Y           26           11.45374449339207
+C           10           4.405286343612335
+The minimum distance is : 22.76856242717137
+The maximum distance is : 42.56873551093573
+The median distance is : 32.66864896905355
+The mean distance is : 32.66864896905355
+The standard deviation of distance is : 9.90008654188218
+
+===== Option 3: NonPolar AA (input: 2XHE 1A8O) =====
+1.ALL
+2.Per category
+3.Within category
+4.Specific AA
+Please choose a number: Please choose one of the following categories: Polar AA, NonPolar AA, Positive AA, Negative AA: Category   Frequency   Percentage
+L              79          21.293800539083556
+V              69          18.598382749326145
+A              60          16.172506738544474
+I              44          11.859838274932615
+G              37          9.973045822102426
+P              28          7.547169811320755
+M              25          6.738544474393531
+F              25          6.738544474393531
+W              4          1.078167115902965
+The minimum distance is : 22.76856242717137
+The maximum distance is : 42.56873551093573
+The median distance is : 32.66864896905355
+The mean distance is : 32.66864896905355
+The standard deviation of distance is : 9.90008654188218
+
+===== Option 3: Positive AA (input: 2XHE 1A8O) =====
+1.ALL
+2.Per category
+3.Within category
+4.Specific AA
+Please choose a number: Please choose one of the following categories: Polar AA, NonPolar AA, Positive AA, Negative AA: Category   Frequency   Percentage
+R              62           47.32824427480916
+K              50           38.16793893129771
+H              19           14.50381679389313
+The minimum distance is : 22.76856242717137
+The maximum distance is : 42.56873551093573
+The median distance is : 32.66864896905355
+The mean distance is : 32.66864896905355
+The standard deviation of distance is : 9.90008654188218
+
+===== Option 3: Negative AA (input: 2XHE 1A8O) =====
+1.ALL
+2.Per category
+3.Within category
+4.Specific AA
+Please choose a number: Please choose one of the following categories: Polar AA, NonPolar AA, Positive AA, Negative AA: Category   Frequency   Percentage
+E             67          54.47154471544715
+D             56          45.52845528455284
+The minimum distance is : 22.76856242717137
+The maximum distance is : 42.56873551093573
+The median distance is : 32.66864896905355
+The mean distance is : 32.66864896905355
+The standard deviation of distance is : 9.90008654188218
+
+===== Option 4: L (input: 2XHE 1A8O) =====
+1.ALL
+2.Per category
+3.Within category
+4.Specific AA
+Please choose a number: Please enter the one-letter code of any amino acid: L   9.272300469483568%
+The minimum distance is : 22.76856242717137
+The maximum distance is : 42.56873551093573
+The median distance is : 32.66864896905355
+The mean distance is : 32.66864896905355
+The standard deviation of distance is : 9.90008654188218
+
