@@ -77,12 +77,6 @@ Distances are in ångströms (Å).
 5. **Measure** the Euclidean distance between the first and last CA atom.
 6. **Display** the results as text and Matplotlib charts.
 
-## Limitations
-
-- The selected structures must together contain all 20 standard amino acids; otherwise the program stops with a `KeyError`.
-- Modified residues stored as `HETATM`, such as selenomethionine (MSE), are not counted.
-- In files with several chains, the first and last CA atoms can belong to different chains.
-- The X-ray filter is not applied to files already in the folder.
 
 ## Built with
 
